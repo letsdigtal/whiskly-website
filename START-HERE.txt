@@ -1,0 +1,21 @@
+WHISKLY — RESPONSIVE STOREFRONT
+
+Extract the whole ZIP and open index.html. No server is required. Keep the HTML,
+CSS, JavaScript, fonts, and image folders together when uploading to a static host.
+
+The store includes five $12 cookbooks, two bundles, and a ten-recipe sampler.
+All 125 requested titles appear both in their product lists and the hero rotation.
+Each paid cookbook shows one complete recipe, and the sampler shows two per book.
+Open images/index.html to preview the six local covers and recipe banners.
+
+Checkout and email delivery are not live. Nothing is sent or charged. To enable
+Gumroad checkout links, fill in the product URLs in whiskly.config.js. The bag
+then shows a Gumroad link for each configured item; it does not create a combined
+cart on Gumroad. Configure your own email provider before collecting email.
+
+The original sample-page image files are unchanged in images/reference/. They
+are labeled as layout references. No PDFs were created or replaced in this phase.
+
+The separate Python source package includes the Jinja templates, editable catalog,
+and exporter. Run python -m pip install -r requirements.txt and then
+python build_static.py to generate the plain HTML, CSS, and JavaScript export.
