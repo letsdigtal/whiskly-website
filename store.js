@@ -36,7 +36,7 @@ function saveBag() {
     checkout.innerHTML = selection.length ? selection.map(id => {
       const item = items[id];
       const link = gumroadLink(id);
-      return `<div class="demo-order-line"><span>${text(item.title)}</span><strong>${money(item.price)}</strong></div><div class="checkout-item-action">${link ? `<a class="text-link gumroad-button" href="${text(link)}" rel="noopener noreferrer">Buy ${text(item.title)} on Gumroad ↗</a>` : '<button type="button" class="btn outline" disabled>Gumroad checkout coming soon</button>'}</div>`;
+      return `<div class="demo-order-line"><span>${text(item.title)}</span><strong>${money(item.price)}</strong></div><div class="checkout-item-action">${link ? `<a class="text-link gumroad-button" data-gumroad-single-product="true" href="${text(link)}" rel="noopener noreferrer">Buy ${text(item.title)} on Gumroad ↗</a>` : '<button type="button" class="btn outline" disabled>Gumroad checkout coming soon</button>'}</div>`;
     }).join('') + `<div class="demo-order-line"><strong>Subtotal</strong><strong>${money(total())}</strong></div>` : '<p>Your bag is empty.</p>';
   }
 }
